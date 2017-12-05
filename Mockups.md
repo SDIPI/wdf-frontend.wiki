@@ -2,10 +2,10 @@ Here are the interface mockups for the different views :
 
 ## Page Trackers
 
-![](https://imgur.com/XKdEIG8)
+![](https://i.imgur.com/XKdEIG8.jpg)
 
-![](https://imgur.com/vFQasL3)
+![](https://i.imgur.com/vFQasL3.jpg)
 
 ## Page Profil
 
-![](https://imgur.com/pVKbs5g)
+![](https://i.imgur.com/pVKbs5g.jpg)
